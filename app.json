@@ -24,7 +24,7 @@
         "android.permission.CAMERA",
         "android.permission.RECORD_AUDIO"
       ],
-      "package": "com.worknai.hrms"
+      "package": "com.worknai.hrmsapp"
     },
     "web": {
       "favicon": "./assets/images/worknai.png"
@@ -38,8 +38,9 @@
     ],
     "extra": {
       "eas": {
-        "projectId": "46cff1b1-7a54-45d8-9f35-907bedeacd35"
+        "projectId": "d0aa119d-9df6-42cf-bdeb-7937057cdad6"
       }
-    }
+    },
+    "owner": "raghavnaruto123"
   }
 }
